@@ -95,8 +95,7 @@ The file contains one canonical Mise version, for example `16.4` or `16.4-beta.1
 ## Development
 
 ```sh
-mise trust && mise install
-mise run setup
+./scripts/bootstrap
 mise run check
 ```
 
